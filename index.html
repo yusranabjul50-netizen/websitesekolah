@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Sekolah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigasi -->
+    <header>
+        <h1>SMK NEGERI 1 gorontalo utara</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#guru">Guru & Staf</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Beranda -->
+    <section id="home" class="hero">
+        <h2>Selamat Datang di SMK Negeri 1 gorontalo utara</h2>
+        <p>Membangun generasi cerdas, berkarakter, dan berprestasi.</p>
+    </section>
+
+    <!-- Profil Sekolah -->
+    <section id="profil" class="content">
+        <h2>Profil Sekolah</h2>
+        <p><strong>Visi:</strong> Menjadi sekolah unggul dalam prestasi akademik dan non-akademik.</p>
+        <p><strong>Misi:</strong></p>
+        <ul>
+            <li>Meningkatkan kualitas pembelajaran.</li>
+            <li>Menumbuhkan sikap disiplin dan tanggung jawab.</li>
+            <li>Mengembangkan potensi siswa di berbagai bidang.</li>
+        </ul>
+    </section>
+
+    <!-- Data Guru -->
+    <section id="guru" class="content">
+        <h2>Guru dan Staf</h2>
+        <div class="guru-grid">
+            <div class="guru-card">
+                <img src="https://via.placeholder.com/150" alt="Guru 1">
+                <h3>Ibu Siti Aminah, M.Pd</h3>
+                <p>Guru Matematika</p>
+            </div>
+            <div class="guru-card">
+                <img src="https://via.placeholder.com/150" alt="Guru 2">
+                <h3>Bapak Ahmad Rifai, S.Pd</h3>
+                <p>Guru Bahasa Indonesia</p>
+            </div>
+            <div class="guru-card">
+                <img src="https://via.placeholder.com/150" alt="Guru 3">
+                <h3>Ibu Dewi Kartika, S.Pd</h3>
+                <p>Guru IPA</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri -->
+    <section id="galeri" class="content">
+        <h2>Galeri Kegiatan</h2>
+        <div class="galeri-container">
+            <img src="https://via.placeholder.com/300x200" alt="Kegiatan 1" class="galeri-item">
+            <img src="https://via.placeholder.com/300x200" alt="Kegiatan 2" class="galeri-item">
+            <img src="https://via.placeholder.com/300x200" alt="Kegiatan 3" class="galeri-item">
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="content">
+        <h2>Kontak Sekolah</h2>
+        <form id="kontakForm">
+            <label for="nama">Nama:</label>
+            <input type="text" id="nama" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+            <label for="pesan">Pesan:</label>
+            <textarea id="pesan" required></textarea>
+            <button type="submit">Kirim</button>
+        </form>
+        <p id="statusPesan"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 SMA Negeri Harapan Bangsa. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
